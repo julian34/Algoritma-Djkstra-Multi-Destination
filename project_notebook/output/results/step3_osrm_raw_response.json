@@ -1,0 +1,171 @@
+{
+    "code": "Ok",
+    "distances": [
+        [
+            0,
+            328.3,
+            424.2,
+            426.5,
+            568.7
+        ],
+        [
+            328.3,
+            0,
+            662,
+            664.3,
+            897
+        ],
+        [
+            424.2,
+            662,
+            0,
+            2.4,
+            992.9
+        ],
+        [
+            426.5,
+            664.3,
+            2.4,
+            0,
+            995.2
+        ],
+        [
+            568.7,
+            897,
+            992.9,
+            995.2,
+            0
+        ]
+    ],
+    "destinations": [
+        {
+            "hint": "WWM7gVertYEeAAAADQAAAAAAAAAAAAAA29uqQfiUDUEAAAAAAAAAAB4AAAANAAAAAAAAAAAAAAC-QAAA04C2Bgi1hv8fgbYG4bSG_wAA_wwAAAAA",
+            "location": [
+                112.623827,
+                -7.949048
+            ],
+            "name": "Jalan Dewandaru",
+            "distance": 9.42488716
+        },
+        {
+            "hint": "2UFlgWdwfYQFAAAAXwAAANkAAAAvAAAApiaAQCefgkIHEhdDQsgCQgUAAABfAAAA2QAAAC8AAAC-QAAAcnm2BuWwhv8PebYGGLGG_wQA_wwAAAAA",
+            "location": [
+                112.621938,
+                -7.950107
+            ],
+            "name": "Jalan Bunga Merak II",
+            "distance": 12.28599258
+        },
+        {
+            "hint": "RWM7gVvxhIkwAAAAYQAAACQAAABlAAAAS2QGQpjihkIXtMlBgMOMQjAAAABhAAAAJAAAAGUAAAC-QAAA4Ya2BkWthv8Dh7YGia2G_wIATwcAAAAA",
+            "location": [
+                112.625377,
+                -7.951035
+            ],
+            "name": "Jalan Athurium",
+            "distance": 8.402930174
+        },
+        {
+            "hint": "RWM7gVvxhIkzAAAAXgAAACQAAABlAAAAM90PQi4mgkIXtMlBgMOMQjMAAABeAAAAJAAAAGUAAAC-QAAA9Ia2Bjuthv_ihrYGF62G_wIATwcAAAAA",
+            "location": [
+                112.625396,
+                -7.951045
+            ],
+            "name": "Jalan Athurium",
+            "distance": 4.448610092
+        },
+        {
+            "hint": "hEh5hIlIeYQIAAAAAwAAAAAAAAAAAAAAmssZQVdzLEAAAAAAAAAAAAgAAAADAAAAAAAAAAAAAAC-QAAAS3i2BkDBhv8feLYGAcGG_wAADxMAAAAA",
+            "location": [
+                112.621643,
+                -7.94592
+            ],
+            "name": "Jalan Cengkeh",
+            "distance": 8.490234524
+        }
+    ],
+    "durations": [
+        [
+            0,
+            54.4,
+            68.3,
+            68.6,
+            66.9
+        ],
+        [
+            54.3,
+            0,
+            107,
+            107.3,
+            121.2
+        ],
+        [
+            68.3,
+            113.6,
+            0,
+            0.3,
+            135.2
+        ],
+        [
+            68.6,
+            113.9,
+            0.3,
+            0,
+            135.5
+        ],
+        [
+            63.6,
+            118,
+            131.9,
+            132.2,
+            0
+        ]
+    ],
+    "sources": [
+        {
+            "hint": "WWM7gVertYEeAAAADQAAAAAAAAAAAAAA29uqQfiUDUEAAAAAAAAAAB4AAAANAAAAAAAAAAAAAAC-QAAA04C2Bgi1hv8fgbYG4bSG_wAA_wwAAAAA",
+            "location": [
+                112.623827,
+                -7.949048
+            ],
+            "name": "Jalan Dewandaru",
+            "distance": 9.42488716
+        },
+        {
+            "hint": "2UFlgWdwfYQFAAAAXwAAANkAAAAvAAAApiaAQCefgkIHEhdDQsgCQgUAAABfAAAA2QAAAC8AAAC-QAAAcnm2BuWwhv8PebYGGLGG_wQA_wwAAAAA",
+            "location": [
+                112.621938,
+                -7.950107
+            ],
+            "name": "Jalan Bunga Merak II",
+            "distance": 12.28599258
+        },
+        {
+            "hint": "RWM7gVvxhIkwAAAAYQAAACQAAABlAAAAS2QGQpjihkIXtMlBgMOMQjAAAABhAAAAJAAAAGUAAAC-QAAA4Ya2BkWthv8Dh7YGia2G_wIATwcAAAAA",
+            "location": [
+                112.625377,
+                -7.951035
+            ],
+            "name": "Jalan Athurium",
+            "distance": 8.402930174
+        },
+        {
+            "hint": "RWM7gVvxhIkzAAAAXgAAACQAAABlAAAAM90PQi4mgkIXtMlBgMOMQjMAAABeAAAAJAAAAGUAAAC-QAAA9Ia2Bjuthv_ihrYGF62G_wIATwcAAAAA",
+            "location": [
+                112.625396,
+                -7.951045
+            ],
+            "name": "Jalan Athurium",
+            "distance": 4.448610092
+        },
+        {
+            "hint": "hEh5hIlIeYQIAAAAAwAAAAAAAAAAAAAAmssZQVdzLEAAAAAAAAAAAAgAAAADAAAAAAAAAAAAAAC-QAAAS3i2BkDBhv8feLYGAcGG_wAADxMAAAAA",
+            "location": [
+                112.621643,
+                -7.94592
+            ],
+            "name": "Jalan Cengkeh",
+            "distance": 8.490234524
+        }
+    ]
+}

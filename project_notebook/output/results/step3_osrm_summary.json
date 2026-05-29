@@ -1,0 +1,19 @@
+{
+    "step": "Step 3 - Membentuk Matriks Jarak dan Durasi OSRM",
+    "jumlah_node": 5,
+    "jumlah_depot": 1,
+    "jumlah_pelanggan": 4,
+    "ukuran_distance_matrix": [
+        5,
+        5
+    ],
+    "ukuran_duration_matrix": [
+        5,
+        5
+    ],
+    "processing_time_seconds": 1.227304458618164,
+    "distance_matrix_file": "c:\\Users\\jardm\\Documents\\Djaktra\\Djikstra-Multi-Destination\\project_notebook\\output\\results\\step3_distance_matrix_km.xlsx",
+    "duration_matrix_file": "c:\\Users\\jardm\\Documents\\Djaktra\\Djikstra-Multi-Destination\\project_notebook\\output\\results\\step3_duration_matrix_min.xlsx",
+    "locations_index_file": "c:\\Users\\jardm\\Documents\\Djaktra\\Djikstra-Multi-Destination\\project_notebook\\output\\results\\step3_locations_index.xlsx",
+    "osrm_raw_response_file": "c:\\Users\\jardm\\Documents\\Djaktra\\Djikstra-Multi-Destination\\project_notebook\\output\\results\\step3_osrm_raw_response.json"
+}

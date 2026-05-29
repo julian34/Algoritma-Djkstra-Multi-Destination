@@ -1,0 +1,10 @@
+{
+    "jumlah_depot": 1,
+    "jumlah_pelanggan_total": 4,
+    "jumlah_pelanggan_dipilih": 4,
+    "jumlah_node_osrm": 5,
+    "file_depot": "c:\\Users\\jardm\\Documents\\Djaktra\\Djikstra-Multi-Destination\\project_notebook\\data\\depot.xlsx",
+    "file_customers": "c:\\Users\\jardm\\Documents\\Djaktra\\Djikstra-Multi-Destination\\project_notebook\\data\\customers.xlsx",
+    "file_locations_for_osrm": "c:\\Users\\jardm\\Documents\\Djaktra\\Djikstra-Multi-Destination\\project_notebook\\output\\results\\step2_locations_for_osrm.xlsx",
+    "file_map": "c:\\Users\\jardm\\Documents\\Djaktra\\Djikstra-Multi-Destination\\project_notebook\\output\\maps\\step2_depot_customers_map.html"
+}

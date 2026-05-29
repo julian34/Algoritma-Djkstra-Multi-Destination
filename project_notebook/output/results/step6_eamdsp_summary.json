@@ -1,0 +1,21 @@
+{
+    "algorithm": "EAMDSP",
+    "source_awal": "DEPOT",
+    "cost_metric": "distance_km",
+    "destination_order_result": [
+        "C001",
+        "C002",
+        "C003",
+        "C004"
+    ],
+    "full_path": "DEPOT → C001 → C002 → C003 → C004",
+    "number_of_destinations": 4,
+    "successful_segments": 4,
+    "failed_segments": 0,
+    "total_distance_km": 1.9879,
+    "total_duration_min": 4.953333333333332,
+    "total_visited_nodes": 12,
+    "unique_visited_nodes": 5,
+    "status": "success",
+    "processing_time_seconds": 0.0008218288421630859
+}

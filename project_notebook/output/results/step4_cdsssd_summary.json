@@ -1,0 +1,11 @@
+{
+    "algorithm": "CDSSSD",
+    "source": "DEPOT",
+    "number_of_destinations": 4,
+    "successful_routes": 4,
+    "failed_routes": 0,
+    "total_distance_km": 1.7477,
+    "total_duration_min": 4.303333333333333,
+    "total_visited_nodes": 8,
+    "processing_time_seconds": 0.0011785030364990234
+}

@@ -1,0 +1,20 @@
+{
+    "algorithm": "MDMSMD",
+    "source_awal": "DEPOT",
+    "destination_order": [
+        "C001",
+        "C002",
+        "C003",
+        "C004"
+    ],
+    "full_path": "DEPOT → C001 → C002 → C003 → C004",
+    "number_of_destinations": 4,
+    "successful_segments": 4,
+    "failed_segments": 0,
+    "total_distance_km": 1.9879,
+    "total_duration_min": 4.953333333333332,
+    "total_visited_nodes": 8,
+    "unique_visited_nodes": 5,
+    "status": "success",
+    "processing_time_seconds": 0.002157449722290039
+}
