@@ -109,8 +109,27 @@ warning akan menghapus tabel yang tidak dikelola oleh schema Next.js.
 docker compose up --build
 ```
 
+Jika ingin menjalankan di background:
+
+```bash
+docker compose up -d --build
+```
+
+Jika sebelumnya pernah menjalankan stack lama dengan kredensial database berbeda,
+reset volume PostgreSQL sekali agar schema bersih:
+
+```bash
+docker compose down -v
+docker compose up --build
+```
+
 Service yang berjalan:
 
 - `solver`: Python routing solver di port `8000`.
 - `web`: Next.js full stack di port `3000`.
 - `postgres`: database PostgreSQL di port `5432`.
+
+URL aplikasi:
+
+- Dashboard: `http://127.0.0.1:3000`
+- Solver health: `http://127.0.0.1:8000/health`

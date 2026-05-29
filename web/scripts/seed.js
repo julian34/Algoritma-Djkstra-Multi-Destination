@@ -1,30 +1,30 @@
-import { PrismaClient } from '@prisma/client';
+import { PrismaClient } from "@prisma/client";
 
 const prisma = new PrismaClient();
 
 const DEFAULT_DEPOT = {
-  namaDepot: 'Depot Galon Pusat',
-  alamat: 'Titik pusat toko depot air',
+  namaDepot: "Depot Galon Pusat",
+  alamat: "Titik pusat toko depot air",
   latitude: -7.94244696762181,
   longitude: 112.61640127197477,
 };
 
 const DEFAULT_CUSTOMERS = [
   {
-    namaPelanggan: 'Pelanggan Veteran',
-    alamat: 'Jl. Veteran, Ketawanggede, Lowokwaru, Kota Malang',
+    namaPelanggan: "Pelanggan Veteran",
+    alamat: "Jl. Veteran, Ketawanggede, Lowokwaru, Kota Malang",
     latitude: -7.9541234,
     longitude: 112.6149012,
   },
   {
-    namaPelanggan: 'Pelanggan Sumbersari',
-    alamat: 'Jl. Sumbersari, Lowokwaru, Kota Malang',
+    namaPelanggan: "Pelanggan Sumbersari",
+    alamat: "Jl. Sumbersari, Lowokwaru, Kota Malang",
     latitude: -7.9561,
     longitude: 112.6105,
   },
   {
-    namaPelanggan: 'Pelanggan Dinoyo',
-    alamat: 'Jl. MT Haryono, Dinoyo, Lowokwaru, Kota Malang',
+    namaPelanggan: "Pelanggan Dinoyo",
+    alamat: "Jl. MT Haryono, Dinoyo, Lowokwaru, Kota Malang",
     latitude: -7.9448,
     longitude: 112.6087,
   },
@@ -48,10 +48,13 @@ async function upsertByName(model, nameField, data) {
 }
 
 async function main() {
-  await upsertByName(prisma.depotGalon, 'namaDepot', DEFAULT_DEPOT);
+  const depotCount = await prisma.depotGalon.count();
+  if (depotCount === 0) {
+    await prisma.depotGalon.create({ data: DEFAULT_DEPOT });
+  }
 
   for (const customer of DEFAULT_CUSTOMERS) {
-    await upsertByName(prisma.pelanggan, 'namaPelanggan', customer);
+    await upsertByName(prisma.pelanggan, "namaPelanggan", customer);
   }
 }
 

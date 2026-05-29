@@ -1,4 +1,20 @@
 services:
+  postgres:
+    image: postgres:16-alpine
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: djikstra_db
+      POSTGRES_USER: djikstra
+      POSTGRES_PASSWORD: djikstra_secret
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U djikstra -d djikstra_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
   solver:
     build:
       context: .
@@ -7,6 +23,17 @@ services:
       - "8000:8000"
     environment:
       - OSRM_BASE_URL=http://router.project-osrm.org
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5).read()",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
 
   web:
     build:
@@ -15,22 +42,22 @@ services:
     ports:
       - "3000:3000"
     environment:
-      - DATABASE_URL=postgresql://laravel:secret@postgres:5432/laravel?schema=public
+      - DATABASE_URL=postgresql://djikstra:djikstra_secret@postgres:5432/djikstra_db?schema=public
       - ROUTING_SOLVER_URL=http://solver:8000
     depends_on:
-      - solver
-      - postgres
-
-  postgres:
-    image: postgres:16-alpine
-    ports:
-      - "5432:5432"
-    environment:
-      POSTGRES_DB: laravel
-      POSTGRES_USER: laravel
-      POSTGRES_PASSWORD: secret
-    volumes:
-      - pgdata:/var/lib/postgresql/data
+      postgres:
+        condition: service_healthy
+      solver:
+        condition: service_healthy
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          'node -e "fetch(''http://127.0.0.1:3000'').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"',
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 20
 
 volumes:
   pgdata:

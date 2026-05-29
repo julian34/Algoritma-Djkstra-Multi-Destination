@@ -1,14 +1,14 @@
-import { prisma } from '@/lib/prisma';
-import { json, handleError, readJson } from '@/lib/http';
-import { serializeDepot } from '@/lib/serializers';
-import { depotSchema } from '@/lib/validation';
+import { prisma } from "@/lib/prisma";
+import { json, handleError, readJson } from "@/lib/http";
+import { serializeDepot } from "@/lib/serializers";
+import { depotSchema } from "@/lib/validation";
 
-export const runtime = 'nodejs';
+export const runtime = "nodejs";
 
 export async function GET() {
   try {
     const depots = await prisma.depotGalon.findMany({
-      orderBy: { createdAt: 'desc' },
+      orderBy: { createdAt: "desc" },
     });
 
     return json({ data: depots.map(serializeDepot) });
@@ -19,6 +19,17 @@ export async function GET() {
 
 export async function POST(request) {
   try {
+    const existingCount = await prisma.depotGalon.count();
+    if (existingCount > 0) {
+      return json(
+        {
+          message:
+            "Hanya boleh ada satu depot. Silakan edit depot yang sudah ada.",
+        },
+        { status: 400 },
+      );
+    }
+
     const data = depotSchema.parse(await readJson(request));
     const depot = await prisma.depotGalon.create({
       data: {
@@ -31,10 +42,10 @@ export async function POST(request) {
 
     return json(
       {
-        message: 'Depot galon berhasil disimpan.',
+        message: "Depot galon berhasil disimpan.",
         data: serializeDepot(depot),
       },
-      { status: 201 }
+      { status: 201 },
     );
   } catch (error) {
     return handleError(error);
